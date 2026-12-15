@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ICT - Student Club Members</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            background-color: #ffdeeb;
+            font-family: Arial, sans-serif;
+            color: #70485a;
+        }
+
+        .navbar {
+            background-color: #e05390;
+            padding: 15px 30px;
+        }
+
+        .navbar-brand {
+            color: white;
+            font-family: Georgia, serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .navbar-brand:hover {
+            color: #ffe4ef;
+        }
+
+        .nav-link {
+            color: white;
+            font-weight: 500;
+            margin-left: 15px;
+        }
+
+        .nav-link:hover {
+            color: #ffe4ef;
+        }
+
+        .nav-link.active {
+            color: white;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .container-box {
+            max-width: 550px;
+            margin: 60px auto;
+            background-color: white;
+            padding: 30px;
+            border: 2px solid #f2a7c6;
+            border-radius: 22px;
+            box-shadow: 0 8px 25px #ebb2ca;
+        }
+
+        h2 {
+            color: #d94182;
+            font-family: Georgia, serif;
+            font-weight: bold;
+        }
+
+        label {
+            color: #b34775;
+            font-weight: bold;
+        }
+
+        .form-control {
+            border: 2px solid #f7bfd8;
+            border-radius: 10px;
+            padding: 11px;
+            background-color: #fff7fa;
+        }
+
+        .form-control:focus {
+            border-color: #d94182;
+            box-shadow: 0 0 0 3px #fce0eb;
+        }
+
+        .btn-pink {
+            background-color: #e05390;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 12px;
+            font-weight: bold;
+        }
+
+        .btn-pink:hover {
+            background-color: #c73c77;
+            color: white;
+        }
+
+        .pink-box {
+            background-color: #fff0f5;
+            border: 1px solid #f2a7c6;
+            border-radius: 10px;
+            padding: 15px;
+            color: #880e4f;
+            line-height: 1.8;
+        }
+
+        hr {
+            border-color: #f2a7c6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a class="navbar-brand" href="portfolio.html">
+                ICT ♡
+            </a>
+
+            <button class="navbar-toggler bg-light"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">
+                            My Portfolio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="skills_test.html">
+                            Skills Test
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="club_members.html">
+                            Drill
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Seat Work
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="container container-box">
+
+        <div class="text-center mb-4">
+            <h2>⋆.𐙚 ̊ Student Club 𐙚</h2>
+            <p class="text-muted">Member Management System</p>
+        </div>
+
+        <hr>
+
+        <div class="mb-3">
+            <label for="first_name" class="form-label">
+                First Name
+            </label>
+
+            <input type="text" id="first_name"
+                   class="form-control"
+                   placeholder="Enter first name">
+        </div>
+
+        <div class="mb-3">
+            <label for="last_name" class="form-label">
+                Last Name
+            </label>
+
+            <input type="text" id="last_name"
+                   class="form-control"
+                   placeholder="Enter last name">
+        </div>
+
+        <button type="button"
+                py-click="add_member"
+                class="btn btn-pink w-100">
+            Add Member
+        </button>
+
+        <hr class="my-4">
+
+        <h5 style="color: #ad1457;">ུ ❃۪ Club Members</h5>
+
+        <div id="output">
+            <p class="text-muted">
+                Add a member to see the roster.
+            </p>
+        </div>
+
+    </div>
+
+    <script type="py" src="./club_members.py"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
